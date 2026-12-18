@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  macos:
+    # Apple Silicon runner. The TDLibKit binary artifact is large; caching
+    # comes from the SwiftPM cache in the runner image.
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+          uname -m
+
+      - name: Format
+        run: swift format lint --strict --recursive .
+
+      - name: Domain tests
+        run: swift test --package-path Packages/Domain
+
+      - name: Core tests
+        run: swift test --package-path Packages/OrcaDriveCore
+
+      - name: App build
+        run: |
+          xcodebuild -project OrcaDrive.xcodeproj -scheme OrcaDrive \
+            -destination 'platform=macOS' build
+
+      - name: Secret scan
+        run: ./scripts/check-secrets.sh

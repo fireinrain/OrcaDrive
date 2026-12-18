@@ -1,43 +1,47 @@
-//
-//  orcadriveUITests.swift
-//  orcadriveUITests
-//
-//  Created by sunrise on 2026/12/16.
-//
-
 import XCTest
 
-final class orcadriveUITests: XCTestCase {
-
+final class OrcaDriveUITests: XCTestCase {
     override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
-
-        // In UI tests it is usually best to stop immediately when a failure occurs.
         continueAfterFailure = false
-
-        // In UI tests it’s important to set the initial state - such as interface orientation - required for your tests before they run. The setUp method is a good place to do this.
     }
 
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-    }
-
+    /// Launches in Simplified Chinese so assertions are deterministic, and
+    /// brings the app to the foreground before querying.
     @MainActor
-    func testExample() throws {
-        // UI tests must launch the application that they test.
+    private func launchApp() -> XCUIApplication {
         let app = XCUIApplication()
+        app.launchArguments += ["-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
         app.launch()
-
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
+        app.activate()
+        return app
     }
 
     @MainActor
-    func testLaunchPerformance() throws {
-        if #available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 7.0, *) {
-            // This measures how long it takes to launch your application.
-            measure(metrics: [XCTApplicationLaunchMetric()]) {
-                XCUIApplication().launch()
-            }
-        }
+    func testSidebarNavigationShowsCoreSections() throws {
+        let app = launchApp()
+
+        // Query globally: SwiftUI sidebar rows are exposed as StaticText
+        // values, and the Outline container is not always queryable.
+        let accountRow = app.staticTexts.matching(NSPredicate(format: "value == %@", "账户")).firstMatch
+        XCTAssertTrue(accountRow.waitForExistence(timeout: 60))
+        accountRow.click()
+
+        XCTAssertTrue(app.textFields["API ID"].waitForExistence(timeout: 30))
+        XCTAssertTrue(app.secureTextFields["API Hash"].exists)
+
+        app.staticTexts.matching(NSPredicate(format: "value == %@", "设置")).firstMatch.click()
+        XCTAssertTrue(
+            app.staticTexts.matching(NSPredicate(format: "value == %@", "本地索引")).firstMatch
+                .waitForExistence(timeout: 30)
+        )
+    }
+
+    @MainActor
+    func testBackupWarningIsVisible() throws {
+        let app = launchApp()
+        let warning = app.staticTexts.matching(
+            NSPredicate(format: "value CONTAINS %@", "Telegram 不是唯一备份")
+        ).firstMatch
+        XCTAssertTrue(warning.waitForExistence(timeout: 60))
     }
 }

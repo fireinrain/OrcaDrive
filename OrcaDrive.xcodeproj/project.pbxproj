@@ -1,0 +1,932 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		89331EE630D39C7B004DACDA /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C50230D2D3B4009BA1C4 /* Domain */; };
+		A1B2C30C30D2D3B4009BA1C4 /* FileProviderExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A1B2C30130D2D3B4009BA1C4 /* FileProviderExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A1B2C30F30D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C30D30D2D3B4009BA1C4 /* OrcaDriveCore */; };
+		A1B2C31030D2D3B4009BA1C4 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C30E30D2D3B4009BA1C4 /* Domain */; };
+		A1B2C40C30D2D3B4009BA1C4 /* TelegramAgent.xpc in Embed XPC Services */ = {isa = PBXBuildFile; fileRef = A1B2C40130D2D3B4009BA1C4 /* TelegramAgent.xpc */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A1B2C40F30D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C40D30D2D3B4009BA1C4 /* OrcaDriveCore */; };
+		A1B2C41030D2D3B4009BA1C4 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C40E30D2D3B4009BA1C4 /* Domain */; };
+		A1B2C50130D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C50030D2D3B4009BA1C4 /* OrcaDriveCore */; };
+		D0C0A00130D2D3B4009BA1C4 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = D0C0A00230D2D3B4009BA1C4 /* Domain */; };
+		D0C0A00430D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */ = {isa = PBXBuildFile; productRef = D0C0A00530D2D3B4009BA1C4 /* OrcaDriveCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		89D2C1A230D2D3B4009BA1C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D2C18830D2D3B0009BA1C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89D2C18F30D2D3B0009BA1C4;
+			remoteInfo = OrcaDrive;
+		};
+		89D2C1AC30D2D3B4009BA1C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D2C18830D2D3B0009BA1C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89D2C18F30D2D3B0009BA1C4;
+			remoteInfo = OrcaDrive;
+		};
+		A1B2C30930D2D3B4009BA1C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D2C18830D2D3B0009BA1C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B2C30030D2D3B4009BA1C4;
+			remoteInfo = FileProviderExtension;
+		};
+		A1B2C40930D2D3B4009BA1C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89D2C18830D2D3B0009BA1C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B2C40030D2D3B4009BA1C4;
+			remoteInfo = TelegramAgent;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A1B2C30B30D2D3B4009BA1C4 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1B2C30C30D2D3B4009BA1C4 /* FileProviderExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C40B30D2D3B4009BA1C4 /* Embed XPC Services */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/XPCServices;
+			dstSubfolderSpec = 1;
+			files = (
+				A1B2C40C30D2D3B4009BA1C4 /* TelegramAgent.xpc in Embed XPC Services */,
+			);
+			name = "Embed XPC Services";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		89D2C19030D2D3B0009BA1C4 /* OrcaDrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OrcaDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		89D2C1A130D2D3B4009BA1C4 /* OrcaDriveTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrcaDriveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		89D2C1AB30D2D3B4009BA1C4 /* OrcaDriveUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrcaDriveUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C30130D2D3B4009BA1C4 /* FileProviderExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FileProviderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C40130D2D3B4009BA1C4 /* TelegramAgent.xpc */ = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; includeInIndex = 0; path = TelegramAgent.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A1B2C31130D2D3B4009BA1C4 /* Exceptions for "Extensions/FileProviderExtension" folder in "FileProviderExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A1B2C30030D2D3B4009BA1C4 /* FileProviderExtension */;
+		};
+		A1B2C41130D2D3B4009BA1C4 /* Exceptions for "XPCServices/TelegramAgent" folder in "TelegramAgent" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A1B2C40030D2D3B4009BA1C4 /* TelegramAgent */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		89D2C19230D2D3B0009BA1C4 /* OrcaDrive */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OrcaDrive;
+			sourceTree = "<group>";
+		};
+		89D2C1A430D2D3B4009BA1C4 /* OrcaDriveTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OrcaDriveTests;
+			sourceTree = "<group>";
+		};
+		89D2C1AE30D2D3B4009BA1C4 /* OrcaDriveUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OrcaDriveUITests;
+			sourceTree = "<group>";
+		};
+		A1B2C30230D2D3B4009BA1C4 /* Extensions/FileProviderExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A1B2C31130D2D3B4009BA1C4 /* Exceptions for "Extensions/FileProviderExtension" folder in "FileProviderExtension" target */,
+			);
+			path = Extensions/FileProviderExtension;
+			sourceTree = "<group>";
+		};
+		A1B2C40230D2D3B4009BA1C4 /* XPCServices/TelegramAgent */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A1B2C41130D2D3B4009BA1C4 /* Exceptions for "XPCServices/TelegramAgent" folder in "TelegramAgent" target */,
+			);
+			path = XPCServices/TelegramAgent;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		89D2C18D30D2D3B0009BA1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0C0A00130D2D3B4009BA1C4 /* Domain in Frameworks */,
+				D0C0A00430D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C19E30D2D3B4009BA1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89331EE630D39C7B004DACDA /* Domain in Frameworks */,
+				A1B2C50130D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C1A830D2D3B4009BA1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C30430D2D3B4009BA1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C30F30D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */,
+				A1B2C31030D2D3B4009BA1C4 /* Domain in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C40430D2D3B4009BA1C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C40F30D2D3B4009BA1C4 /* OrcaDriveCore in Frameworks */,
+				A1B2C41030D2D3B4009BA1C4 /* Domain in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		89D2C18730D2D3B0009BA1C4 = {
+			isa = PBXGroup;
+			children = (
+				89D2C19230D2D3B0009BA1C4 /* OrcaDrive */,
+				89D2C1A430D2D3B4009BA1C4 /* OrcaDriveTests */,
+				89D2C1AE30D2D3B4009BA1C4 /* OrcaDriveUITests */,
+				A1B2C30230D2D3B4009BA1C4 /* Extensions/FileProviderExtension */,
+				A1B2C40230D2D3B4009BA1C4 /* XPCServices/TelegramAgent */,
+				89D2C19130D2D3B0009BA1C4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		89D2C19130D2D3B0009BA1C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				89D2C19030D2D3B0009BA1C4 /* OrcaDrive.app */,
+				89D2C1A130D2D3B4009BA1C4 /* OrcaDriveTests.xctest */,
+				89D2C1AB30D2D3B4009BA1C4 /* OrcaDriveUITests.xctest */,
+				A1B2C30130D2D3B4009BA1C4 /* FileProviderExtension.appex */,
+				A1B2C40130D2D3B4009BA1C4 /* TelegramAgent.xpc */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89D2C18F30D2D3B0009BA1C4 /* OrcaDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89D2C1B530D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDrive" */;
+			buildPhases = (
+				89D2C18C30D2D3B0009BA1C4 /* Sources */,
+				89D2C18D30D2D3B0009BA1C4 /* Frameworks */,
+				89D2C18E30D2D3B0009BA1C4 /* Resources */,
+				A1B2C30B30D2D3B4009BA1C4 /* Embed Foundation Extensions */,
+				A1B2C40B30D2D3B4009BA1C4 /* Embed XPC Services */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B2C30A30D2D3B4009BA1C4 /* PBXTargetDependency */,
+				A1B2C40A30D2D3B4009BA1C4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				89D2C19230D2D3B0009BA1C4 /* OrcaDrive */,
+			);
+			name = OrcaDrive;
+			packageProductDependencies = (
+				D0C0A00230D2D3B4009BA1C4 /* Domain */,
+				D0C0A00530D2D3B4009BA1C4 /* OrcaDriveCore */,
+			);
+			productName = OrcaDrive;
+			productReference = 89D2C19030D2D3B0009BA1C4 /* OrcaDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+		89D2C1A030D2D3B4009BA1C4 /* OrcaDriveTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89D2C1B830D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDriveTests" */;
+			buildPhases = (
+				89D2C19D30D2D3B4009BA1C4 /* Sources */,
+				89D2C19E30D2D3B4009BA1C4 /* Frameworks */,
+				89D2C19F30D2D3B4009BA1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89D2C1A330D2D3B4009BA1C4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				89D2C1A430D2D3B4009BA1C4 /* OrcaDriveTests */,
+			);
+			name = OrcaDriveTests;
+			packageProductDependencies = (
+				A1B2C50030D2D3B4009BA1C4 /* OrcaDriveCore */,
+				A1B2C50230D2D3B4009BA1C4 /* Domain */,
+			);
+			productName = OrcaDriveTests;
+			productReference = 89D2C1A130D2D3B4009BA1C4 /* OrcaDriveTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		89D2C1AA30D2D3B4009BA1C4 /* OrcaDriveUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89D2C1BB30D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDriveUITests" */;
+			buildPhases = (
+				89D2C1A730D2D3B4009BA1C4 /* Sources */,
+				89D2C1A830D2D3B4009BA1C4 /* Frameworks */,
+				89D2C1A930D2D3B4009BA1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89D2C1AD30D2D3B4009BA1C4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				89D2C1AE30D2D3B4009BA1C4 /* OrcaDriveUITests */,
+			);
+			name = OrcaDriveUITests;
+			packageProductDependencies = (
+			);
+			productName = OrcaDriveUITests;
+			productReference = 89D2C1AB30D2D3B4009BA1C4 /* OrcaDriveUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A1B2C30030D2D3B4009BA1C4 /* FileProviderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C30630D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "FileProviderExtension" */;
+			buildPhases = (
+				A1B2C30330D2D3B4009BA1C4 /* Sources */,
+				A1B2C30430D2D3B4009BA1C4 /* Frameworks */,
+				A1B2C30530D2D3B4009BA1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C30230D2D3B4009BA1C4 /* Extensions/FileProviderExtension */,
+			);
+			name = FileProviderExtension;
+			packageProductDependencies = (
+				A1B2C30D30D2D3B4009BA1C4 /* OrcaDriveCore */,
+				A1B2C30E30D2D3B4009BA1C4 /* Domain */,
+			);
+			productName = FileProviderExtension;
+			productReference = A1B2C30130D2D3B4009BA1C4 /* FileProviderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A1B2C40030D2D3B4009BA1C4 /* TelegramAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C40630D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "TelegramAgent" */;
+			buildPhases = (
+				A1B2C40330D2D3B4009BA1C4 /* Sources */,
+				A1B2C40430D2D3B4009BA1C4 /* Frameworks */,
+				A1B2C40530D2D3B4009BA1C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C40230D2D3B4009BA1C4 /* XPCServices/TelegramAgent */,
+			);
+			name = TelegramAgent;
+			packageProductDependencies = (
+				A1B2C40D30D2D3B4009BA1C4 /* OrcaDriveCore */,
+				A1B2C40E30D2D3B4009BA1C4 /* Domain */,
+			);
+			productName = TelegramAgent;
+			productReference = A1B2C40130D2D3B4009BA1C4 /* TelegramAgent.xpc */;
+			productType = "com.apple.product-type.xpc-service";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89D2C18830D2D3B0009BA1C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					89D2C18F30D2D3B0009BA1C4 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					89D2C1A030D2D3B4009BA1C4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 89D2C18F30D2D3B0009BA1C4;
+					};
+					89D2C1AA30D2D3B4009BA1C4 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 89D2C18F30D2D3B0009BA1C4;
+					};
+				};
+			};
+			buildConfigurationList = 89D2C18B30D2D3B0009BA1C4 /* Build configuration list for PBXProject "OrcaDrive" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 89D2C18730D2D3B0009BA1C4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D0C0A00330D2D3B4009BA1C4 /* XCLocalSwiftPackageReference "Packages/Domain" */,
+				D0C0A00630D2D3B4009BA1C4 /* XCLocalSwiftPackageReference "Packages/OrcaDriveCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 89D2C19130D2D3B0009BA1C4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89D2C18F30D2D3B0009BA1C4 /* OrcaDrive */,
+				89D2C1A030D2D3B4009BA1C4 /* OrcaDriveTests */,
+				89D2C1AA30D2D3B4009BA1C4 /* OrcaDriveUITests */,
+				A1B2C30030D2D3B4009BA1C4 /* FileProviderExtension */,
+				A1B2C40030D2D3B4009BA1C4 /* TelegramAgent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		89D2C18E30D2D3B0009BA1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C19F30D2D3B4009BA1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C1A930D2D3B4009BA1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C30530D2D3B4009BA1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C40530D2D3B4009BA1C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		89D2C18C30D2D3B0009BA1C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C19D30D2D3B4009BA1C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89D2C1A730D2D3B4009BA1C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C30330D2D3B4009BA1C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C40330D2D3B4009BA1C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		89D2C1A330D2D3B4009BA1C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89D2C18F30D2D3B0009BA1C4 /* OrcaDrive */;
+			targetProxy = 89D2C1A230D2D3B4009BA1C4 /* PBXContainerItemProxy */;
+		};
+		89D2C1AD30D2D3B4009BA1C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89D2C18F30D2D3B0009BA1C4 /* OrcaDrive */;
+			targetProxy = 89D2C1AC30D2D3B4009BA1C4 /* PBXContainerItemProxy */;
+		};
+		A1B2C30A30D2D3B4009BA1C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B2C30030D2D3B4009BA1C4 /* FileProviderExtension */;
+			targetProxy = A1B2C30930D2D3B4009BA1C4 /* PBXContainerItemProxy */;
+		};
+		A1B2C40A30D2D3B4009BA1C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B2C40030D2D3B4009BA1C4 /* TelegramAgent */;
+			targetProxy = A1B2C40930D2D3B4009BA1C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		89D2C1B330D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		89D2C1B430D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		89D2C1B630D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = OrcaDrive/OrcaDrive.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OrcaDrive/Preview Content\"";
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OrcaDrive;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_ORCAAppGroupIdentifier = "$(TeamIdentifierPrefix)com.fireinrian.orcadrive";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		89D2C1B730D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = OrcaDrive/OrcaDrive.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OrcaDrive/Preview Content\"";
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = OrcaDrive;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_ORCAAppGroupIdentifier = "$(TeamIdentifierPrefix)com.fireinrian.orcadrive";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		89D2C1B930D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadriveTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrcaDrive.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OrcaDrive";
+			};
+			name = Debug;
+		};
+		89D2C1BA30D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadriveTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OrcaDrive.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OrcaDrive";
+			};
+			name = Release;
+		};
+		89D2C1BC30D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadriveUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = OrcaDrive;
+			};
+			name = Debug;
+		};
+		89D2C1BD30D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadriveUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = OrcaDrive;
+			};
+			name = Release;
+		};
+		A1B2C30730D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FileProviderExtension/FileProviderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Extensions/FileProviderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive.FileProviderExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A1B2C30830D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extensions/FileProviderExtension/FileProviderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Extensions/FileProviderExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive.FileProviderExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A1B2C40730D2D3B4009BA1C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = XPCServices/TelegramAgent/TelegramAgent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = XPCServices/TelegramAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive.TelegramAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A1B2C40830D2D3B4009BA1C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = XPCServices/TelegramAgent/TelegramAgent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GLQUWM84GD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = XPCServices/TelegramAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fireinrian.orcadrive.TelegramAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		89D2C18B30D2D3B0009BA1C4 /* Build configuration list for PBXProject "OrcaDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89D2C1B330D2D3B4009BA1C4 /* Debug */,
+				89D2C1B430D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89D2C1B530D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89D2C1B630D2D3B4009BA1C4 /* Debug */,
+				89D2C1B730D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89D2C1B830D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDriveTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89D2C1B930D2D3B4009BA1C4 /* Debug */,
+				89D2C1BA30D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		89D2C1BB30D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "OrcaDriveUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89D2C1BC30D2D3B4009BA1C4 /* Debug */,
+				89D2C1BD30D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C30630D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "FileProviderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C30730D2D3B4009BA1C4 /* Debug */,
+				A1B2C30830D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C40630D2D3B4009BA1C4 /* Build configuration list for PBXNativeTarget "TelegramAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C40730D2D3B4009BA1C4 /* Debug */,
+				A1B2C40830D2D3B4009BA1C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D0C0A00330D2D3B4009BA1C4 /* XCLocalSwiftPackageReference "Packages/Domain" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Domain;
+		};
+		D0C0A00630D2D3B4009BA1C4 /* XCLocalSwiftPackageReference "Packages/OrcaDriveCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/OrcaDriveCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C30D30D2D3B4009BA1C4 /* OrcaDriveCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OrcaDriveCore;
+		};
+		A1B2C30E30D2D3B4009BA1C4 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		A1B2C40D30D2D3B4009BA1C4 /* OrcaDriveCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OrcaDriveCore;
+		};
+		A1B2C40E30D2D3B4009BA1C4 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		A1B2C50030D2D3B4009BA1C4 /* OrcaDriveCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OrcaDriveCore;
+		};
+		A1B2C50230D2D3B4009BA1C4 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		D0C0A00230D2D3B4009BA1C4 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		D0C0A00530D2D3B4009BA1C4 /* OrcaDriveCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OrcaDriveCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 89D2C18830D2D3B0009BA1C4 /* Project object */;
+}

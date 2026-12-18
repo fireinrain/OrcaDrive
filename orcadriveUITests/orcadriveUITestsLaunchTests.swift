@@ -1,13 +1,13 @@
 //
-//  orcadriveUITestsLaunchTests.swift
-//  orcadriveUITests
+//  OrcaDriveUITestsLaunchTests.swift
+//  OrcaDriveUITests
 //
 //  Created by sunrise on 2026/12/16.
 //
 
 import XCTest
 
-final class orcadriveUITestsLaunchTests: XCTestCase {
+final class OrcaDriveUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
